@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <!-- Shield Background -->
+  <path d="M100 10 L180 45 L180 120 Q180 175 100 210 Q20 175 20 120 L20 45 Z" fill="#0A3D91"/>
+  <!-- Shield Border -->
+  <path d="M100 10 L180 45 L180 120 Q180 175 100 210 Q20 175 20 120 L20 45 Z" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <!-- Inner Shield -->
+  <path d="M100 28 L163 57 L163 118 Q163 162 100 192 Q37 162 37 118 L37 57 Z" fill="#0A3D91" stroke="#D4AF37" stroke-width="1.5"/>
+
+  <!-- Torch flame -->
+  <path d="M95 65 Q90 58 93 52 Q96 46 100 44 Q104 46 107 52 Q110 58 105 65 Q103 60 100 58 Q97 60 95 65Z" fill="#D4AF37"/>
+  <!-- Torch body -->
+  <rect x="96" y="64" width="8" height="28" rx="2" fill="#D4AF37"/>
+  <!-- Torch base -->
+  <rect x="90" y="90" width="20" height="5" rx="2" fill="#D4AF37"/>
+
+  <!-- Book -->
+  <rect x="72" y="100" width="56" height="32" rx="3" fill="white" opacity="0.9"/>
+  <line x1="100" y1="100" x2="100" y2="132" stroke="#0A3D91" stroke-width="2"/>
+  <!-- Book lines -->
+  <line x1="78" y1="110" x2="96" y2="110" stroke="#0A3D91" stroke-width="1.5"/>
+  <line x1="78" y1="116" x2="96" y2="116" stroke="#0A3D91" stroke-width="1.5"/>
+  <line x1="78" y1="122" x2="96" y2="122" stroke="#0A3D91" stroke-width="1.5"/>
+  <line x1="104" y1="110" x2="122" y2="110" stroke="#0A3D91" stroke-width="1.5"/>
+  <line x1="104" y1="116" x2="122" y2="116" stroke="#0A3D91" stroke-width="1.5"/>
+  <line x1="104" y1="122" x2="122" y2="122" stroke="#0A3D91" stroke-width="1.5"/>
+
+  <!-- Stars -->
+  <circle cx="62" cy="80" r="4" fill="#D4AF37"/>
+  <circle cx="138" cy="80" r="4" fill="#D4AF37"/>
+
+  <!-- ICAN Text -->
+  <text x="100" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="#D4AF37" text-anchor="middle" letter-spacing="3">ICAN</text>
+
+  <!-- Motto line -->
+  <line x1="45" y1="164" x2="155" y2="164" stroke="#D4AF37" stroke-width="0.8" opacity="0.6"/>
+</svg>
